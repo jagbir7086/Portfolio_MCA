@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jagbir Singh — MERN Stack Developer</title>
+  <meta name="description" content="Portfolio of Jagbir Singh, a MERN Stack Developer from Bokaro Steel City building fast, dependable full-stack web applications with MongoDB, Express.js, React.js, and Node.js.">
+  <meta name="theme-color" content="#F6F2EA">
+
+  <!-- Editorial serif, humanist sans, and subtle mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Remix Icon -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top scroll progress hairline -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Jagbir Singh — Home">
+        <span class="brand-mark" aria-hidden="true">JS.</span>
+        <span class="brand-name">Jagbir Singh</span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#journey" class="nav-link">Journey</a>
+        <a href="#voices" class="nav-link">Notes</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="./images/jagbirsinghcv.pdf" class="nav-resume" target="_blank" rel="noopener noreferrer">
+          Resume <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+        </a>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <i class="ri-menu-3-line" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="availability-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to MERN &amp; Full-Stack Opportunities</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I’m Jagbir Singh — a
+            <span class="underline-hand">
+              <em>MERN stack</em>
+              <svg viewBox="0 0 220 14" fill="none" aria-hidden="true" preserveAspectRatio="none">
+                <path d="M2 10.5C48 3.5 142 1.8 218 8.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+              </svg>
+            </span>
+            developer turning ideas into dependable web apps.
+          </h1>
+
+          <p class="hero-tagline">
+            From MongoDB schemas and clean Express APIs to responsive React interfaces — I build practical, maintainable products that feel effortless to use.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">
+              See Selected Work
+              <i class="ri-arrow-down-right-line" aria-hidden="true"></i>
+            </a>
+            <a href="./images/jagbirsinghcv.pdf" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+              <i class="ri-file-text-line" aria-hidden="true"></i>
+              View Resume PDF
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span><i class="ri-map-pin-2-line" aria-hidden="true"></i> Bokaro Steel City, Jharkhand</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span><i class="ri-graduation-cap-line" aria-hidden="true"></i> MCA (2025)</span>
+          </div>
+        </div>
+
+        <!-- Tactile Maker ID Card (keeps 198x229 portrait sharp at natural scale) -->
+        <aside class="hero-card-wrap reveal" aria-label="Developer profile card">
+          <div class="maker-card">
+            <span class="tape-strip" aria-hidden="true"></span>
+
+            <div class="portrait-frame">
+              <img src="./images/3739.JPG" alt="Portrait of Jagbir Singh" width="198" height="229">
+            </div>
+
+            <div class="maker-card-body">
+              <p class="maker-kicker">Developer Card · 01</p>
+              <h2 class="maker-name">Jagbir Singh</h2>
+              <p class="maker-role">MERN Stack Developer</p>
+
+              <dl class="maker-specs">
+                <div>
+                  <dt>Stack</dt>
+                  <dd>MongoDB · Express · React · Node</dd>
+                </div>
+                <div>
+                  <dt>Certified</dt>
+                  <dd>Kurukshetra Coding School</dd>
+                </div>
+                <div>
+                  <dt>Based in</dt>
+                  <dd>Bokaro, India (IST)</dd>
+                </div>
+              </dl>
+
+              <div class="maker-socials">
+                <a href="https://github.com/jagbir7086" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                  <i class="ri-github-line" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/jagbirsingh-300b3358" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                  <i class="ri-linkedin-line" aria-hidden="true"></i>
+                </a>
+                <a href="mailto:pawanjs29feb@gmail.com" aria-label="Email Jagbir Singh">
+                  <i class="ri-mail-line" aria-hidden="true"></i>
+                </a>
+                <a href="https://wa.me/919507213166" target="_blank" rel="noopener noreferrer" aria-label="Message on WhatsApp">
+                  <i class="ri-whatsapp-line" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Quiet Craft Strip -->
+    <section class="stats-strip" aria-label="Key milestones">
+      <div class="container stats-grid">
+        <div class="stat-item reveal">
+          <span class="stat-num">60+</span>
+          <span class="stat-label">Total Projects Built</span>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-num">50+</span>
+          <span class="stat-label">GitHub Repositories</span>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-num">20+</span>
+          <span class="stat-label">Real-World &amp; UI Builds</span>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-num">45+</span>
+          <span class="stat-label">LinkedIn Dev Posts</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">01 / About</span>
+          <h2 class="section-title">Practical engineering, built step by step.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <p class="lead">
+              I’m Jagbir Singh, a Full Stack Developer specializing in the MERN stack — MongoDB, Express.js, React.js, and Node.js.
+            </p>
+            <p>
+              My path into software hasn’t been a straight textbook line, and I think that’s a strength. Years of hands-on roles — from field service to teaching computer fundamentals and web technologies at FEA (NGO) — taught me patience, clear communication, and how real people actually use technology.
+            </p>
+            <p>
+              Alongside completing my <strong>MCA in 2025</strong> and earning my MERN certification from <strong>Kurukshetra Coding School</strong>, I’ve focused on writing clean, modular JavaScript, designing thoughtful MongoDB schemas, securing APIs with JWT and bcrypt, and crafting responsive interfaces that work well on every screen.
+            </p>
+
+            <div class="about-note">
+              <i class="ri-quill-pen-line" aria-hidden="true"></i>
+              <p>
+                <strong>How I approach code:</strong> start with the problem, keep the architecture honest, make it readable for the next person, and sweat the small UX details.
+              </p>
+            </div>
+          </div>
+
+          <div class="capabilities-card reveal">
+            <h3 class="card-kicker">What I Build</h3>
+            <ul class="capability-list">
+              <li>
+                <span class="cap-num">01</span>
+                <div>
+                  <strong>Full-Stack MERN Applications</strong>
+                  <p>End-to-end builds from database schema to deployed React frontend.</p>
+                </div>
+              </li>
+              <li>
+                <span class="cap-num">02</span>
+                <div>
+                  <strong>RESTful APIs &amp; Server Logic</strong>
+                  <p>Clean Express routes, middleware, validation, and Multer file uploads.</p>
+                </div>
+              </li>
+              <li>
+                <span class="cap-num">03</span>
+                <div>
+                  <strong>Responsive User Interfaces</strong>
+                  <p>Accessible HTML5, CSS3, Tailwind, and React components for any screen.</p>
+                </div>
+              </li>
+              <li>
+                <span class="cap-num">04</span>
+                <div>
+                  <strong>Auth, Security &amp; Databases</strong>
+                  <p>JWT, bcrypt, sessions, cookie-parser, and structured Mongoose models.</p>
+                </div>
+              </li>
+              <li>
+                <span class="cap-num">05</span>
+                <div>
+                  <strong>Integrations &amp; Deployment</strong>
+                  <p>Connecting third-party services, Git workflows, and production hosting.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work / Projects -->
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">02 / Selected Work</span>
+          <h2 class="section-title">Things I’ve designed, wired, and shipped.</h2>
+          <p class="section-subtitle">
+            A mix of core MERN application architectures from my resume and hands-on web interfaces you can inspect on GitHub.
+          </p>
+        </div>
+
+        <!-- Core MERN Case Studies (from CV) -->
+        <div class="mern-builds">
+          <div class="subhead-row reveal">
+            <h3 class="subhead-label">Core MERN Stack Builds</h3>
+            <span class="subhead-note">Architecture &amp; Problem Solving</span>
+          </div>
+
+          <div class="case-grid">
+            <article class="case-card reveal">
+              <div class="case-top">
+                <span class="case-num">Build 01</span>
+                <span class="case-tag">MERN</span>
+              </div>
+              <h4 class="case-title">Task Manager with Deadlines</h4>
+              <p class="case-problem">
+                <strong>Problem:</strong> People often lose track of tasks or miss important deadlines across scattered notes.
+              </p>
+              <ul class="case-features">
+                <li>Create tasks with due dates and priority levels</li>
+                <li>Set reminders and mark items complete</li>
+                <li>Filter by priority or category with date handling</li>
+              </ul>
+              <div class="tag-row">
+                <span>React State</span>
+                <span>Express Middleware</span>
+                <span>MongoDB</span>
+                <span>Date Logic</span>
+              </div>
+            </article>
+
+            <article class="case-card reveal">
+              <div class="case-top">
+                <span class="case-num">Build 02</span>
+                <span class="case-tag">Full-Stack</span>
+              </div>
+              <h4 class="case-title">Mini E-Commerce App</h4>
+              <p class="case-problem">
+                <strong>Problem:</strong> Local sellers need a clean digital storefront with simple inventory control.
+              </p>
+              <ul class="case-features">
+                <li>Product listings, shopping cart, and checkout flow</li>
+                <li>User authentication and order history tracking</li>
+                <li>Admin panel with image uploads and stock management</li>
+              </ul>
+              <div class="tag-row">
+                <span>Multer</span>
+                <span>Sessions</span>
+                <span>Node.js</span>
+                <span>Mongoose</span>
+              </div>
+            </article>
+
+            <article class="case-card reveal">
+              <div class="case-top">
+                <span class="case-num">Build 03</span>
+                <span class="case-tag">MERN</span>
+              </div>
+              <h4 class="case-title">Travel Planner App</h4>
+              <p class="case-problem">
+                <strong>Problem:</strong> Travelers need one organized place to manage itineraries, stops, and notes.
+              </p>
+              <ul class="case-features">
+                <li>Add destinations, travel dates, and trip notes</li>
+                <li>Bookmark favourite places and attach photos</li>
+                <li>Shareable trip plans with structured schedules</li>
+              </ul>
+              <div class="tag-row">
+                <span>React Calendar</span>
+                <span>MongoDB Schemas</span>
+                <span>File Uploads</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Visual Project Gallery with Filter Tabs -->
+        <div class="gallery-block">
+          <div class="gallery-toolbar reveal">
+            <div>
+              <h3 class="subhead-label">Interface &amp; Code Previews</h3>
+              <p class="gallery-count" id="galleryCount">Showing 6 of 6 projects</p>
+            </div>
+
+            <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+              <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+              <button type="button" class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack</button>
+              <button type="button" class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">Frontend / UI</button>
+              <button type="button" class="filter-btn" data-filter="game" role="tab" aria-selected="false">Interactive</button>
+            </div>
+          </div>
+
+          <div class="project-grid" id="projectGrid">
+            <!-- Project 1: Ice Valley -->
+            <article class="project-card reveal" data-category="fullstack"
+              data-title="Ice Valley"
+              data-meta="Full-Stack Storefront · Repo: IveValley"
+              data-summary="A full-stack ice cream shop interface running on a local Node server with dedicated routes for Products, Contacts, About Us, Profile, and Login."
+              data-stack="HTML5, CSS3, JavaScript, Node.js, Express.js"
+              data-url="https://github.com/jagbir7086/IveValley"
+              data-img="./images/ice_velly.png"
+              data-crop="default">
+              <button type="button" class="browser-mock" data-open-modal aria-label="Preview Ice Valley project details">
+                <div class="browser-chrome">
+                  <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="browser-url">github.com/jagbir7086/IveValley</span>
+                  <span class="preview-hint"><i class="ri-zoom-in-line" aria-hidden="true"></i> Inspect</span>
+                </div>
+                <div class="shot-frame">
+                  <img src="./images/ice_velly.png" alt="Ice Valley storefront homepage preview" loading="lazy">
+                </div>
+              </button>
+              <div class="project-body">
+                <div class="project-head">
+                  <h4>Ice Valley</h4>
+                  <span class="project-kind">Full-Stack</span>
+                </div>
+                <p>Ice cream storefront featuring product catalog navigation, user profile view, and login flow.</p>
+                <div class="project-footer">
+                  <span class="project-repo">Node · Express · Frontend</span>
+                  <a href="https://github.com/jagbir7086/IveValley" target="_blank" rel="noopener noreferrer" class="text-link">
+                    Source <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: Bubble Game -->
+            <article class="project-card reveal" data-category="game"
+              data-title="Bubble Game"
+              data-meta="Interactive JS Game · Repo: Bubblegame"
+              data-summary="A fast-paced number-matching browser game built with vanilla JavaScript event delegation, dynamic DOM rendering, target hit logic, and live score tracking."
+              data-stack="HTML5, CSS3, Vanilla JavaScript, DOM Events"
+              data-url="https://github.com/jagbir7086/Bubblegame"
+              data-img="./images/bubblegame.png"
+              data-crop="bubble">
+              <button type="button" class="browser-mock" data-open-modal aria-label="Preview Bubble Game project details">
+                <div class="browser-chrome">
+                  <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="browser-url">github.com/jagbir7086/Bubblegame</span>
+                  <span class="preview-hint"><i class="ri-zoom-in-line" aria-hidden="true"></i> Inspect</span>
+                </div>
+                <div class="shot-frame shot-bubble">
+                  <img src="./images/bubblegame.png" alt="Bubble Game interactive number grid preview" loading="lazy">
+                </div>
+              </button>
+              <div class="project-body">
+                <div class="project-head">
+                  <h4>Bubble Game</h4>
+                  <span class="project-kind">Interactive</span>
+                </div>
+                <p>Browser-based number-matching game with live score updates and clean event delegation.</p>
+                <div class="project-footer">
+                  <span class="project-repo">HTML · CSS · JavaScript</span>
+                  <a href="https://github.com/jagbir7086/Bubblegame" target="_blank" rel="noopener noreferrer" class="text-link">
+                    Source <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3: MRKT.AI -->
+            <article class="project-card reveal" data-category="frontend"
+              data-title="MRKT.AI Landing Page"
+              data-meta="Marketing UI · Repo: Expresso"
+              data-summary="A modern product landing page exploring expressive serif/sans contrast, CTA button styling, star-rating social proof, and a brand logo marquee."
+              data-stack="HTML5, CSS3, Responsive Layout"
+              data-url="https://github.com/jagbir7086/Expresso"
+              data-img="./images/mrkt.ai.png"
+              data-crop="default">
+              <button type="button" class="browser-mock" data-open-modal aria-label="Preview MRKT.AI Landing Page project details">
+                <div class="browser-chrome">
+                  <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="browser-url">github.com/jagbir7086/Expresso</span>
+                  <span class="preview-hint"><i class="ri-zoom-in-line" aria-hidden="true"></i> Inspect</span>
+                </div>
+                <div class="shot-frame">
+                  <img src="./images/mrkt.ai.png" alt="MRKT.AI marketing landing page preview" loading="lazy">
+                </div>
+              </button>
+              <div class="project-body">
+                <div class="project-head">
+                  <h4>MRKT.AI Landing Page</h4>
+                  <span class="project-kind">Frontend / UI</span>
+                </div>
+                <p>AI-driven marketing homepage layout with bold display type, dual CTAs, and partner strip.</p>
+                <div class="project-footer">
+                  <span class="project-repo">HTML · CSS · Repo: Expresso</span>
+                  <a href="https://github.com/jagbir7086/Expresso" target="_blank" rel="noopener noreferrer" class="text-link">
+                    Source <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4: Expandable Nature Slider -->
+            <article class="project-card reveal" data-category="frontend"
+              data-title="Expandable Nature Slider"
+              data-meta="UI Motion Study · Repo: Flash.Inc"
+              data-summary="An accordion-style image gallery slider that smoothly expands the selected nature panel into focus while keeping neighboring previews tall and accessible."
+              data-stack="HTML5, CSS3, Transitions, JavaScript"
+              data-url="https://github.com/jagbir7086/Flash.Inc"
+              data-img="./images/changer.png"
+              data-crop="default">
+              <button type="button" class="browser-mock" data-open-modal aria-label="Preview Expandable Nature Slider project details">
+                <div class="browser-chrome">
+                  <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="browser-url">github.com/jagbir7086/Flash.Inc</span>
+                  <span class="preview-hint"><i class="ri-zoom-in-line" aria-hidden="true"></i> Inspect</span>
+                </div>
+                <div class="shot-frame">
+                  <img src="./images/changer.png" alt="Expandable accordion nature image slider preview" loading="lazy">
+                </div>
+              </button>
+              <div class="project-body">
+                <div class="project-head">
+                  <h4>Expandable Nature Slider</h4>
+                  <span class="project-kind">Frontend / UI</span>
+                </div>
+                <p>Pill-shaped expanding card carousel built to study smooth flex transitions and visual rhythm.</p>
+                <div class="project-footer">
+                  <span class="project-repo">HTML · CSS · JS · Repo: Flash.Inc</span>
+                  <a href="https://github.com/jagbir7086/Flash.Inc" target="_blank" rel="noopener noreferrer" class="text-link">
+                    Source <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 5: Facebook UI Clone -->
+            <article class="project-card reveal" data-category="frontend"
+              data-title="Facebook Feed UI Clone"
+              data-meta="Complex Layout · Repo: Faceboook"
+              data-summary="A faithful three-column social feed recreation featuring a sticky top navigation bar, left shortcuts sidebar, stories strip, post composer, and scrollable contacts list."
+              data-stack="HTML5, CSS3, Flexbox, UI Cloning"
+              data-url="https://github.com/jagbir7086/Faceboook"
+              data-img="./images/facebook.png"
+              data-crop="default">
+              <button type="button" class="browser-mock" data-open-modal aria-label="Preview Facebook Feed UI Clone project details">
+                <div class="browser-chrome">
+                  <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="browser-url">github.com/jagbir7086/Faceboook</span>
+                  <span class="preview-hint"><i class="ri-zoom-in-line" aria-hidden="true"></i> Inspect</span>
+                </div>
+                <div class="shot-frame">
+                  <img src="./images/facebook.png" alt="Facebook three-column feed clone preview" loading="lazy">
+                </div>
+              </button>
+              <div class="project-body">
+                <div class="project-head">
+                  <h4>Facebook Feed UI Clone</h4>
+                  <span class="project-kind">Frontend / UI</span>
+                </div>
+                <p>Multi-column social dashboard with navigation bar, stories shelf, post composer, and contacts.</p>
+                <div class="project-footer">
+                  <span class="project-repo">HTML · CSS · Flexbox</span>
+                  <a href="https://github.com/jagbir7086/Faceboook" target="_blank" rel="noopener noreferrer" class="text-link">
+                    Source <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 6: BASE Studio Concept -->
+            <article class="project-card reveal" data-category="frontend"
+              data-title="BASE Studio Concept"
+              data-meta="Editorial Layout · Repo: Hogi"
+              data-summary="A high-contrast split-screen branding studio concept pairing stark monospace and display typography on the left with bold visual collage art on the right."
+              data-stack="HTML5, CSS3, Split Grid Layout"
+              data-url="https://github.com/jagbir7086/Hogi"
+              data-img="./images/work_studio.png"
+              data-crop="default">
+              <button type="button" class="browser-mock" data-open-modal aria-label="Preview BASE Studio Concept project details">
+                <div class="browser-chrome">
+                  <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="browser-url">github.com/jagbir7086/Hogi</span>
+                  <span class="preview-hint"><i class="ri-zoom-in-line" aria-hidden="true"></i> Inspect</span>
+                </div>
+                <div class="shot-frame">
+                  <img src="./images/work_studio.png" alt="BASE branding studio split-screen layout preview" loading="lazy">
+                </div>
+              </button>
+              <div class="project-body">
+                <div class="project-head">
+                  <h4>BASE Studio Concept</h4>
+                  <span class="project-kind">Frontend / UI</span>
+                </div>
+                <p>Split-screen creative studio concept focused on typographic contrast and poster composition.</p>
+                <div class="project-footer">
+                  <span class="project-repo">HTML · CSS · Repo: Hogi</span>
+                  <a href="https://github.com/jagbir7086/Hogi" target="_blank" rel="noopener noreferrer" class="text-link">
+                    Source <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="more-work reveal">
+            <a href="https://github.com/jagbir7086" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <i class="ri-github-line" aria-hidden="true"></i>
+              Browse all 50+ repos on GitHub
+              <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journey / Resume -->
+    <section class="section journey-section" id="journey">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">03 / Journey &amp; Resume</span>
+          <h2 class="section-title">Experience, education, and the tools I rely on.</h2>
+        </div>
+
+        <div class="journey-grid">
+          <!-- Left: Experience Timeline -->
+          <div class="journey-col reveal">
+            <h3 class="subhead-label">Work Experience</h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-date">Nov 2025 – Present</span>
+                <h4 class="timeline-role">Computer Operator</h4>
+                <p class="timeline-org">Rhodium Pvt Ltd</p>
+              </li>
+              <li class="timeline-item is-highlight">
+                <span class="timeline-date">Feb 2023 – Oct 2025</span>
+                <h4 class="timeline-role">Facilitator</h4>
+                <p class="timeline-org">FEA (NGO)</p>
+                <p class="timeline-desc">
+                  Guided students through computer fundamentals and web technologies, helping learners build lasting confidence with modern digital tools.
+                </p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-date">Aug 2020 – Dec 2023</span>
+                <h4 class="timeline-role">Operator</h4>
+                <p class="timeline-org">Sarda Services, NMCG O&amp;M · Saheb Ganj, Jharkhand</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-date">Dec 2015 – June 2020</span>
+                <h4 class="timeline-role">Field Service Executive (FSE)</h4>
+                <p class="timeline-org">Aircel Distributor · Bokaro, Jharkhand</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-date">Jan 2013 – Oct 2013</span>
+                <h4 class="timeline-role">Operator</h4>
+                <p class="timeline-org">Garden Pvt Ltd · Surat</p>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Right: Education, Certification, Skills -->
+          <div class="journey-col reveal">
+            <h3 class="subhead-label">Education</h3>
+            <div class="edu-ledger">
+              <div class="edu-row">
+                <div>
+                  <strong>MCA (Master of Computer Applications)</strong>
+                  <span>CGPA / Score: 71.15%</span>
+                </div>
+                <span class="edu-year">2025</span>
+              </div>
+              <div class="edu-row">
+                <div>
+                  <strong>BBA (Graduation)</strong>
+                  <span>Score: 59.93%</span>
+                </div>
+                <span class="edu-year">2012</span>
+              </div>
+              <div class="edu-row">
+                <div>
+                  <strong>I.Sc (Intermediate)</strong>
+                  <span>Score: 63%</span>
+                </div>
+                <span class="edu-year">2007</span>
+              </div>
+              <div class="edu-row">
+                <div>
+                  <strong>Matriculation (10th)</strong>
+                  <span>Score: 56%</span>
+                </div>
+                <span class="edu-year">2004</span>
+              </div>
+            </div>
+
+            <div class="cert-card">
+              <i class="ri-award-line" aria-hidden="true"></i>
+              <div>
+                <span class="cert-kicker">Certification</span>
+                <strong>Full Stack MERN Development</strong>
+                <p>Kurukshetra Coding School</p>
+              </div>
+            </div>
+
+            <h3 class="subhead-label skills-heading">Technical Stack</h3>
+            <div class="skill-groups">
+              <div class="skill-row">
+                <span class="skill-label">Frontend</span>
+                <div class="pill-wrap">
+                  <span>HTML5</span><span>CSS3</span><span>Tailwind CSS</span><span>JavaScript (ES6+)</span><span>React.js</span>
+                </div>
+              </div>
+              <div class="skill-row">
+                <span class="skill-label">Backend</span>
+                <div class="pill-wrap">
+                  <span>Node.js</span><span>Express.js</span><span>REST APIs</span><span>Multer</span>
+                </div>
+              </div>
+              <div class="skill-row">
+                <span class="skill-label">Database</span>
+                <div class="pill-wrap">
+                  <span>MongoDB</span><span>Mongoose</span>
+                </div>
+              </div>
+              <div class="skill-row">
+                <span class="skill-label">Auth &amp; Security</span>
+                <div class="pill-wrap">
+                  <span>JWT</span><span>bcrypt</span><span>Sessions</span><span>cookie-parser</span>
+                </div>
+              </div>
+              <div class="skill-row">
+                <span class="skill-label">Tools</span>
+                <div class="pill-wrap">
+                  <span>Git</span><span>GitHub</span><span>GitLens</span>
+                </div>
+              </div>
+              <div class="skill-row">
+                <span class="skill-label">Strengths</span>
+                <div class="pill-wrap pill-soft">
+                  <span>Problem Solving</span><span>Rapid Learning</span><span>Team Collaboration</span><span>Attention to Detail</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="resume-cta">
+              <a href="./images/jagbirsinghcv.pdf" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                <i class="ri-download-2-line" aria-hidden="true"></i>
+                Download Full Resume (PDF)
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials / Notes -->
+    <section class="section voices-section" id="voices">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">04 / Kind Words</span>
+          <h2 class="section-title">What people say about working with Jagbir.</h2>
+        </div>
+
+        <div class="quotes-grid">
+          <blockquote class="quote-card reveal">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p>
+              Working with Jagbir was a game-changer for our startup. He built our platform using the MERN stack with speed and precision. From MongoDB schema design to React UI polish, every layer was thoughtfully executed.
+            </p>
+            <footer>
+              <strong>Alok Sharma</strong>
+            </footer>
+          </blockquote>
+
+          <blockquote class="quote-card reveal">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p>
+              I’ve managed dozens of developers, and Jagbir stands out for his clear understanding of full-stack development. He integrated our backend APIs smoothly with React, keeping the app fast, reliable, and ahead of schedule.
+            </p>
+            <footer>
+              <strong>Rahul Kumar</strong>
+            </footer>
+          </blockquote>
+
+          <blockquote class="quote-card reveal">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p>
+              What sets Jagbir apart is his architectural thinking. He doesn’t just write code — he builds maintainable systems. His MERN expertise helped refactor legacy code cleanly, and his Git hygiene is top-notch.
+            </p>
+            <footer>
+              <strong>Alisha Khan</strong>
+            </footer>
+          </blockquote>
+
+          <blockquote class="quote-card reveal">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p>
+              Our online store needed a complete overhaul, and Jagbir delivered beyond expectations — a responsive React frontend, optimized MongoDB queries, and secure Node/Express authentication that earned great feedback.
+            </p>
+            <footer>
+              <strong>Prakash Shukla</strong>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-info">
+            <span class="section-index section-index-light">05 / Contact</span>
+            <h2 class="contact-title">Let’s build something <em>solid</em> together.</h2>
+            <p class="contact-lead">
+              Whether you’re hiring a MERN Stack Developer, need help with a full-stack web app, or just want to talk code — drop a message and I’ll reply promptly.
+            </p>
+
+            <div class="contact-direct">
+              <div class="contact-row">
+                <i class="ri-mail-line" aria-hidden="true"></i>
+                <div>
+                  <span class="c-label">Email</span>
+                  <div class="email-copy-wrap">
+                    <a href="mailto:pawanjs29feb@gmail.com">pawanjs29feb@gmail.com</a>
+                    <button type="button" class="copy-btn" id="copyEmailBtn" data-email="pawanjs29feb@gmail.com" aria-label="Copy email address">
+                      <i class="ri-file-copy-line" aria-hidden="true"></i>
+                      <span>Copy</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <i class="ri-phone-line" aria-hidden="true"></i>
+                <div>
+                  <span class="c-label">Phone &amp; WhatsApp</span>
+                  <div class="inline-links">
+                    <a href="tel:+919507213166">+91 95072 13166</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="https://wa.me/919507213166" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <i class="ri-map-pin-2-line" aria-hidden="true"></i>
+                <div>
+                  <span class="c-label">Location</span>
+                  <span>Bokaro Steel City, Jharkhand (India) · 827010</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-strip">
+              <a href="https://github.com/jagbir7086" target="_blank" rel="noopener noreferrer">
+                <i class="ri-github-line" aria-hidden="true"></i> GitHub
+              </a>
+              <a href="https://www.linkedin.com/in/jagbirsingh-300b3358" target="_blank" rel="noopener noreferrer">
+                <i class="ri-linkedin-line" aria-hidden="true"></i> LinkedIn
+              </a>
+              <a href="https://www.instagram.com/jagbirsingh7086/" target="_blank" rel="noopener noreferrer">
+                <i class="ri-instagram-line" aria-hidden="true"></i> Instagram
+              </a>
+              <a href="https://www.facebook.com/jagbir.singh.904779/" target="_blank" rel="noopener noreferrer">
+                <i class="ri-facebook-circle-line" aria-hidden="true"></i> Facebook
+              </a>
+            </div>
+          </div>
+
+          <!-- Client-side mailto message composer -->
+          <form class="contact-form" id="contactForm" novalidate>
+            <h3 class="form-title">Send a quick note</h3>
+            <p class="form-subtitle">Opens cleanly in your default email app with everything filled in.</p>
+
+            <div class="field">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="e.g. Rohan Verma" required autocomplete="name">
+            </div>
+
+            <div class="field">
+              <label for="senderEmail">Email Address</label>
+              <input type="email" id="senderEmail" name="email" placeholder="you@company.com" required autocomplete="email">
+            </div>
+
+            <div class="field">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Tell me about the role, project, or idea..." required></textarea>
+            </div>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+
+            <button type="submit" class="btn btn-light">
+              Compose Email
+              <i class="ri-send-plane-line" aria-hidden="true"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="brand-mark brand-mark-sm" aria-hidden="true">JS.</span>
+        <p>© <span id="footerYear">2026</span> Jagbir Singh. Handcrafted with clean HTML, CSS &amp; JavaScript.</p>
+      </div>
+      <div class="footer-right">
+        <a href="#work">Work</a>
+        <a href="#journey">Resume</a>
+        <a href="#home" class="back-top" id="backTop">
+          Back to top <i class="ri-arrow-up-line" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Quick-View Modal -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="document">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close project preview">
+        <i class="ri-close-line" aria-hidden="true"></i>
+      </button>
+
+      <div class="modal-preview">
+        <div class="shot-frame modal-shot" id="modalShotFrame">
+          <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" id="modalImg">
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <p class="modal-meta" id="modalMeta"></p>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-summary" id="modalSummary"></p>
+        <div class="pill-wrap" id="modalStack"></div>
+        <div class="modal-actions">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="modalLink">
+            View Source on GitHub
+            <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+          </a>
+          <button type="button" class="btn btn-secondary" data-close-modal>Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="style.js" defer></script>
+</body>
+</html>
