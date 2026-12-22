@@ -1050,6 +1050,119 @@ ol {
   transform: translateY(-20.2%) scale(1.03);
 }
 
+/* Editorial live-deployment banner for Vercel project cards */
+.vercel-banner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 22px 22px 20px;
+  min-height: 158px;
+  background: var(--card-bg, var(--forest));
+  color: #fffdf8;
+  overflow: hidden;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.vercel-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 88% 18%, rgba(255, 253, 248, 0.14), transparent 52%);
+  pointer-events: none;
+}
+
+.vercel-banner--salary { --card-bg: #203b34; }
+.vercel-banner--travel { --card-bg: #8f3d26; }
+.vercel-banner--tech   { --card-bg: #1e2a38; }
+.vercel-banner--cater  { --card-bg: #5c3a21; }
+.vercel-banner--pods   { --card-bg: #24211f; }
+.vercel-banner--chat   { --card-bg: #2e4a44; }
+.vercel-banner--diet   { --card-bg: #35503a; }
+
+.vercel-banner-top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.vercel-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 253, 248, 0.12);
+  border: 1px solid rgba(255, 253, 248, 0.18);
+  font-size: 1.25rem;
+  color: #fffdf8;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.browser-mock:hover .vercel-icon {
+  transform: translateY(-2px) scale(1.04);
+  background: rgba(255, 253, 248, 0.2);
+}
+
+.vercel-live-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255, 253, 248, 0.12);
+  border: 1px solid rgba(255, 253, 248, 0.18);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #f6f2ea;
+}
+
+.vercel-live-badge::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #6ee7b7;
+  box-shadow: 0 0 0 3px rgba(110, 231, 183, 0.22);
+}
+
+.vercel-banner-title {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-display);
+  font-size: clamp(1.38rem, 2.2vw, 1.72rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: #fffdf8;
+}
+
+.vercel-banner-sub {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: rgba(246, 242, 234, 0.76);
+  margin-top: 2px;
+}
+
+.vercel-banner-bg-icon {
+  position: absolute;
+  right: -12px;
+  bottom: -22px;
+  font-size: 6.4rem;
+  color: rgba(255, 253, 248, 0.06);
+  pointer-events: none;
+  line-height: 1;
+}
+
 .project-body {
   padding: 20px 22px 22px;
   display: flex;
@@ -1096,9 +1209,17 @@ ol {
 }
 
 .project-repo {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   font-family: var(--font-mono);
   font-size: 0.73rem;
   color: var(--muted);
+  transition: color 0.2s ease;
+}
+
+a.project-repo:hover {
+  color: var(--ink);
 }
 
 .text-link {

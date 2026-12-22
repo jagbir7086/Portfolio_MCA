@@ -240,303 +240,282 @@
       <div class="container">
         <div class="section-head reveal">
           <span class="section-index">02 / Selected Work</span>
-          <h2 class="section-title">Things I’ve designed, wired, and shipped.</h2>
+          <h2 class="section-title">Live projects deployed on Vercel.</h2>
           <p class="section-subtitle">
-            A mix of core MERN application architectures from my resume and hands-on web interfaces you can inspect on GitHub.
+            Explore my deployed web applications — click any project to open the live site directly.
           </p>
         </div>
 
-        <!-- Core MERN Case Studies (from CV) -->
-        <div class="mern-builds">
-          <div class="subhead-row reveal">
-            <h3 class="subhead-label">Core MERN Stack Builds</h3>
-            <span class="subhead-note">Architecture &amp; Problem Solving</span>
-          </div>
-
-          <div class="case-grid">
-            <article class="case-card reveal">
-              <div class="case-top">
-                <span class="case-num">Build 01</span>
-                <span class="case-tag">MERN</span>
-              </div>
-              <h4 class="case-title">Task Manager with Deadlines</h4>
-              <p class="case-problem">
-                <strong>Problem:</strong> People often lose track of tasks or miss important deadlines across scattered notes.
-              </p>
-              <ul class="case-features">
-                <li>Create tasks with due dates and priority levels</li>
-                <li>Set reminders and mark items complete</li>
-                <li>Filter by priority or category with date handling</li>
-              </ul>
-              <div class="tag-row">
-                <span>React State</span>
-                <span>Express Middleware</span>
-                <span>MongoDB</span>
-                <span>Date Logic</span>
-              </div>
-            </article>
-
-            <article class="case-card reveal">
-              <div class="case-top">
-                <span class="case-num">Build 02</span>
-                <span class="case-tag">Full-Stack</span>
-              </div>
-              <h4 class="case-title">Mini E-Commerce App</h4>
-              <p class="case-problem">
-                <strong>Problem:</strong> Local sellers need a clean digital storefront with simple inventory control.
-              </p>
-              <ul class="case-features">
-                <li>Product listings, shopping cart, and checkout flow</li>
-                <li>User authentication and order history tracking</li>
-                <li>Admin panel with image uploads and stock management</li>
-              </ul>
-              <div class="tag-row">
-                <span>Multer</span>
-                <span>Sessions</span>
-                <span>Node.js</span>
-                <span>Mongoose</span>
-              </div>
-            </article>
-
-            <article class="case-card reveal">
-              <div class="case-top">
-                <span class="case-num">Build 03</span>
-                <span class="case-tag">MERN</span>
-              </div>
-              <h4 class="case-title">Travel Planner App</h4>
-              <p class="case-problem">
-                <strong>Problem:</strong> Travelers need one organized place to manage itineraries, stops, and notes.
-              </p>
-              <ul class="case-features">
-                <li>Add destinations, travel dates, and trip notes</li>
-                <li>Bookmark favourite places and attach photos</li>
-                <li>Shareable trip plans with structured schedules</li>
-              </ul>
-              <div class="tag-row">
-                <span>React Calendar</span>
-                <span>MongoDB Schemas</span>
-                <span>File Uploads</span>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <!-- Visual Project Gallery with Filter Tabs -->
+        <!-- Vercel Live Projects Gallery -->
         <div class="gallery-block">
           <div class="gallery-toolbar reveal">
             <div>
-              <h3 class="subhead-label">Interface &amp; Code Previews</h3>
-              <p class="gallery-count" id="galleryCount">Showing 6 of 6 projects</p>
+              <h3 class="subhead-label">Live Vercel Deployments</h3>
+              <p class="gallery-count" id="galleryCount">Showing 7 of 7 projects</p>
             </div>
 
             <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
               <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
               <button type="button" class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack</button>
               <button type="button" class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">Frontend / UI</button>
-              <button type="button" class="filter-btn" data-filter="game" role="tab" aria-selected="false">Interactive</button>
             </div>
           </div>
 
           <div class="project-grid" id="projectGrid">
-            <!-- Project 1: Ice Valley -->
-            <article class="project-card reveal" data-category="fullstack"
-              data-title="Ice Valley"
-              data-meta="Full-Stack Storefront · Repo: IveValley"
-              data-summary="A full-stack ice cream shop interface running on a local Node server with dedicated routes for Products, Contacts, About Us, Profile, and Login."
-              data-stack="HTML5, CSS3, JavaScript, Node.js, Express.js"
-              data-url="https://github.com/jagbir7086/IveValley"
-              data-img="./images/ice_velly.png"
-              data-crop="default">
-              <button type="button" class="browser-mock" data-open-modal aria-label="Preview Ice Valley project details">
+            <!-- Project 1: SalarySutra -->
+            <article class="project-card reveal" data-category="fullstack">
+              <a href="https://salary-sutra-dusky.vercel.app/" target="_blank" rel="noopener noreferrer" class="browser-mock" aria-label="Open SalarySutra live site">
                 <div class="browser-chrome">
                   <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-                  <span class="browser-url">github.com/jagbir7086/IveValley</span>
-                  <span class="preview-hint"><i class="ri-zoom-in-line" aria-hidden="true"></i> Inspect</span>
+                  <span class="browser-url">salary-sutra-dusky.vercel.app</span>
+                  <span class="preview-hint"><i class="ri-external-link-line" aria-hidden="true"></i> Open</span>
                 </div>
-                <div class="shot-frame">
-                  <img src="./images/ice_velly.png" alt="Ice Valley storefront homepage preview" loading="lazy">
+                <div class="vercel-banner vercel-banner--salary">
+                  <div class="vercel-banner-top">
+                    <span class="vercel-icon" aria-hidden="true"><i class="ri-wallet-3-line"></i></span>
+                    <span class="vercel-live-badge">Live on Vercel</span>
+                  </div>
+                  <div>
+                    <p class="vercel-banner-title">SalarySutra</p>
+                    <p class="vercel-banner-sub">Full-Stack Payroll &amp; Salary App</p>
+                  </div>
+                  <i class="ri-wallet-3-line vercel-banner-bg-icon" aria-hidden="true"></i>
                 </div>
-              </button>
+              </a>
               <div class="project-body">
                 <div class="project-head">
-                  <h4>Ice Valley</h4>
+                  <h4>SalarySutra</h4>
                   <span class="project-kind">Full-Stack</span>
                 </div>
-                <p>Ice cream storefront featuring product catalog navigation, user profile view, and login flow.</p>
+                <p>Full-stack salary management web application with a connected backend API and responsive frontend.</p>
                 <div class="project-footer">
-                  <span class="project-repo">Node · Express · Frontend</span>
-                  <a href="https://github.com/jagbir7086/IveValley" target="_blank" rel="noopener noreferrer" class="text-link">
-                    Source <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                  <a href="https://github.com/jagbir7086/SalarySutra" target="_blank" rel="noopener noreferrer" class="project-repo">
+                    <i class="ri-github-line" aria-hidden="true"></i> Source
+                  </a>
+                  <a href="https://salary-sutra-dusky.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-link">
+                    Live Demo <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
                   </a>
                 </div>
               </div>
             </article>
 
-            <!-- Project 2: Bubble Game -->
-            <article class="project-card reveal" data-category="game"
-              data-title="Bubble Game"
-              data-meta="Interactive JS Game · Repo: Bubblegame"
-              data-summary="A fast-paced number-matching browser game built with vanilla JavaScript event delegation, dynamic DOM rendering, target hit logic, and live score tracking."
-              data-stack="HTML5, CSS3, Vanilla JavaScript, DOM Events"
-              data-url="https://github.com/jagbir7086/Bubblegame"
-              data-img="./images/bubblegame.png"
-              data-crop="bubble">
-              <button type="button" class="browser-mock" data-open-modal aria-label="Preview Bubble Game project details">
+            <!-- Project 2: RegalNovaTech -->
+            <article class="project-card reveal" data-category="fullstack">
+              <a href="https://regalnovatech.vercel.app/" target="_blank" rel="noopener noreferrer" class="browser-mock" aria-label="Open RegalNovaTech live site">
                 <div class="browser-chrome">
                   <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-                  <span class="browser-url">github.com/jagbir7086/Bubblegame</span>
-                  <span class="preview-hint"><i class="ri-zoom-in-line" aria-hidden="true"></i> Inspect</span>
+                  <span class="browser-url">regalnovatech.vercel.app</span>
+                  <span class="preview-hint"><i class="ri-external-link-line" aria-hidden="true"></i> Open</span>
                 </div>
-                <div class="shot-frame shot-bubble">
-                  <img src="./images/bubblegame.png" alt="Bubble Game interactive number grid preview" loading="lazy">
+                <div class="vercel-banner vercel-banner--tech">
+                  <div class="vercel-banner-top">
+                    <span class="vercel-icon" aria-hidden="true"><i class="ri-cpu-line"></i></span>
+                    <span class="vercel-live-badge">Live on Vercel</span>
+                  </div>
+                  <div>
+                    <p class="vercel-banner-title">RegalNovaTech</p>
+                    <p class="vercel-banner-sub">Premium IT Solutions</p>
+                  </div>
+                  <i class="ri-cpu-line vercel-banner-bg-icon" aria-hidden="true"></i>
                 </div>
-              </button>
+              </a>
               <div class="project-body">
                 <div class="project-head">
-                  <h4>Bubble Game</h4>
-                  <span class="project-kind">Interactive</span>
+                  <h4>RegalNovaTech</h4>
+                  <span class="project-kind">Full-Stack</span>
                 </div>
-                <p>Browser-based number-matching game with live score updates and clean event delegation.</p>
+                <p>IT solutions web platform featuring Sign Up / Login authentication, mobile navigation, and MongoDB-backed API integration.</p>
                 <div class="project-footer">
-                  <span class="project-repo">HTML · CSS · JavaScript</span>
-                  <a href="https://github.com/jagbir7086/Bubblegame" target="_blank" rel="noopener noreferrer" class="text-link">
-                    Source <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                  <a href="https://github.com/jagbir7086/regalnovatech" target="_blank" rel="noopener noreferrer" class="project-repo">
+                    <i class="ri-github-line" aria-hidden="true"></i> Source
+                  </a>
+                  <a href="https://regalnovatech.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-link">
+                    Live Demo <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
                   </a>
                 </div>
               </div>
             </article>
 
-            <!-- Project 3: MRKT.AI -->
-            <article class="project-card reveal" data-category="frontend"
-              data-title="MRKT.AI Landing Page"
-              data-meta="Marketing UI · Repo: Expresso"
-              data-summary="A modern product landing page exploring expressive serif/sans contrast, CTA button styling, star-rating social proof, and a brand logo marquee."
-              data-stack="HTML5, CSS3, Responsive Layout"
-              data-url="https://github.com/jagbir7086/Expresso"
-              data-img="./images/mrkt.ai.png"
-              data-crop="default">
-              <button type="button" class="browser-mock" data-open-modal aria-label="Preview MRKT.AI Landing Page project details">
+            <!-- Project 3: ExploreX Travel Agency (TravelX) -->
+            <article class="project-card reveal" data-category="frontend">
+              <a href="https://travelx-ed5x-git-main-jagbir-singhs-projects.vercel.app/" target="_blank" rel="noopener noreferrer" class="browser-mock" aria-label="Open ExploreX Travel Agency live site">
                 <div class="browser-chrome">
                   <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-                  <span class="browser-url">github.com/jagbir7086/Expresso</span>
-                  <span class="preview-hint"><i class="ri-zoom-in-line" aria-hidden="true"></i> Inspect</span>
+                  <span class="browser-url">travelx-ed5x-git-main…vercel.app</span>
+                  <span class="preview-hint"><i class="ri-external-link-line" aria-hidden="true"></i> Open</span>
                 </div>
-                <div class="shot-frame">
-                  <img src="./images/mrkt.ai.png" alt="MRKT.AI marketing landing page preview" loading="lazy">
+                <div class="vercel-banner vercel-banner--travel">
+                  <div class="vercel-banner-top">
+                    <span class="vercel-icon" aria-hidden="true"><i class="ri-compass-3-line"></i></span>
+                    <span class="vercel-live-badge">Live on Vercel</span>
+                  </div>
+                  <div>
+                    <p class="vercel-banner-title">ExploreX Travel Agency</p>
+                    <p class="vercel-banner-sub">TravelX · Destinations &amp; Pages</p>
+                  </div>
+                  <i class="ri-compass-3-line vercel-banner-bg-icon" aria-hidden="true"></i>
                 </div>
-              </button>
+              </a>
               <div class="project-body">
                 <div class="project-head">
-                  <h4>MRKT.AI Landing Page</h4>
+                  <h4>ExploreX Travel Agency</h4>
                   <span class="project-kind">Frontend / UI</span>
                 </div>
-                <p>AI-driven marketing homepage layout with bold display type, dual CTAs, and partner strip.</p>
+                <p>Multi-page travel agency website showcasing curated destinations, rich photography, and responsive layouts.</p>
                 <div class="project-footer">
-                  <span class="project-repo">HTML · CSS · Repo: Expresso</span>
-                  <a href="https://github.com/jagbir7086/Expresso" target="_blank" rel="noopener noreferrer" class="text-link">
-                    Source <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                  <a href="https://github.com/jagbir7086/TravelX" target="_blank" rel="noopener noreferrer" class="project-repo">
+                    <i class="ri-github-line" aria-hidden="true"></i> Source
+                  </a>
+                  <a href="https://travelx-ed5x-git-main-jagbir-singhs-projects.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-link">
+                    Live Demo <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
                   </a>
                 </div>
               </div>
             </article>
 
-            <!-- Project 4: Expandable Nature Slider -->
-            <article class="project-card reveal" data-category="frontend"
-              data-title="Expandable Nature Slider"
-              data-meta="UI Motion Study · Repo: Flash.Inc"
-              data-summary="An accordion-style image gallery slider that smoothly expands the selected nature panel into focus while keeping neighboring previews tall and accessible."
-              data-stack="HTML5, CSS3, Transitions, JavaScript"
-              data-url="https://github.com/jagbir7086/Flash.Inc"
-              data-img="./images/changer.png"
-              data-crop="default">
-              <button type="button" class="browser-mock" data-open-modal aria-label="Preview Expandable Nature Slider project details">
+            <!-- Project 4: Diet Planner -->
+            <article class="project-card reveal" data-category="fullstack">
+              <a href="https://diet-planner-chi-henna.vercel.app/login" target="_blank" rel="noopener noreferrer" class="browser-mock" aria-label="Open Diet Planner live site">
                 <div class="browser-chrome">
                   <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-                  <span class="browser-url">github.com/jagbir7086/Flash.Inc</span>
-                  <span class="preview-hint"><i class="ri-zoom-in-line" aria-hidden="true"></i> Inspect</span>
+                  <span class="browser-url">diet-planner-chi-henna.vercel.app</span>
+                  <span class="preview-hint"><i class="ri-external-link-line" aria-hidden="true"></i> Open</span>
                 </div>
-                <div class="shot-frame">
-                  <img src="./images/changer.png" alt="Expandable accordion nature image slider preview" loading="lazy">
+                <div class="vercel-banner vercel-banner--diet">
+                  <div class="vercel-banner-top">
+                    <span class="vercel-icon" aria-hidden="true"><i class="ri-heart-pulse-line"></i></span>
+                    <span class="vercel-live-badge">Live on Vercel</span>
+                  </div>
+                  <div>
+                    <p class="vercel-banner-title">Diet Planner</p>
+                    <p class="vercel-banner-sub">Meal Planning &amp; Wellness App</p>
+                  </div>
+                  <i class="ri-heart-pulse-line vercel-banner-bg-icon" aria-hidden="true"></i>
                 </div>
-              </button>
+              </a>
               <div class="project-body">
                 <div class="project-head">
-                  <h4>Expandable Nature Slider</h4>
-                  <span class="project-kind">Frontend / UI</span>
+                  <h4>Diet Planner</h4>
+                  <span class="project-kind">Full-Stack</span>
                 </div>
-                <p>Pill-shaped expanding card carousel built to study smooth flex transitions and visual rhythm.</p>
+                <p>Full-stack diet and nutrition planning application with user login and personalized client workflow.</p>
                 <div class="project-footer">
-                  <span class="project-repo">HTML · CSS · JS · Repo: Flash.Inc</span>
-                  <a href="https://github.com/jagbir7086/Flash.Inc" target="_blank" rel="noopener noreferrer" class="text-link">
-                    Source <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                  <a href="https://github.com/jagbir7086/DietPlanner" target="_blank" rel="noopener noreferrer" class="project-repo">
+                    <i class="ri-github-line" aria-hidden="true"></i> Source
+                  </a>
+                  <a href="https://diet-planner-chi-henna.vercel.app/login" target="_blank" rel="noopener noreferrer" class="text-link">
+                    Live Demo <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
                   </a>
                 </div>
               </div>
             </article>
 
-            <!-- Project 5: Facebook UI Clone -->
-            <article class="project-card reveal" data-category="frontend"
-              data-title="Facebook Feed UI Clone"
-              data-meta="Complex Layout · Repo: Faceboook"
-              data-summary="A faithful three-column social feed recreation featuring a sticky top navigation bar, left shortcuts sidebar, stories strip, post composer, and scrollable contacts list."
-              data-stack="HTML5, CSS3, Flexbox, UI Cloning"
-              data-url="https://github.com/jagbir7086/Faceboook"
-              data-img="./images/facebook.png"
-              data-crop="default">
-              <button type="button" class="browser-mock" data-open-modal aria-label="Preview Facebook Feed UI Clone project details">
+            <!-- Project 5: BakBak -->
+            <article class="project-card reveal" data-category="fullstack">
+              <a href="https://bakbak-smoky.vercel.app/" target="_blank" rel="noopener noreferrer" class="browser-mock" aria-label="Open BakBak live site">
                 <div class="browser-chrome">
                   <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-                  <span class="browser-url">github.com/jagbir7086/Faceboook</span>
-                  <span class="preview-hint"><i class="ri-zoom-in-line" aria-hidden="true"></i> Inspect</span>
+                  <span class="browser-url">bakbak-smoky.vercel.app</span>
+                  <span class="preview-hint"><i class="ri-external-link-line" aria-hidden="true"></i> Open</span>
                 </div>
-                <div class="shot-frame">
-                  <img src="./images/facebook.png" alt="Facebook three-column feed clone preview" loading="lazy">
+                <div class="vercel-banner vercel-banner--chat">
+                  <div class="vercel-banner-top">
+                    <span class="vercel-icon" aria-hidden="true"><i class="ri-chat-voice-line"></i></span>
+                    <span class="vercel-live-badge">Live on Vercel</span>
+                  </div>
+                  <div>
+                    <p class="vercel-banner-title">BakBak</p>
+                    <p class="vercel-banner-sub">Chat &amp; Call Web App</p>
+                  </div>
+                  <i class="ri-chat-voice-line vercel-banner-bg-icon" aria-hidden="true"></i>
                 </div>
-              </button>
+              </a>
               <div class="project-body">
                 <div class="project-head">
-                  <h4>Facebook Feed UI Clone</h4>
-                  <span class="project-kind">Frontend / UI</span>
+                  <h4>BakBak</h4>
+                  <span class="project-kind">Full-Stack</span>
                 </div>
-                <p>Multi-column social dashboard with navigation bar, stories shelf, post composer, and contacts.</p>
+                <p>Chat &amp; call web application built with Vite and deployed live on Vercel.</p>
                 <div class="project-footer">
-                  <span class="project-repo">HTML · CSS · Flexbox</span>
-                  <a href="https://github.com/jagbir7086/Faceboook" target="_blank" rel="noopener noreferrer" class="text-link">
-                    Source <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                  <a href="https://github.com/jagbir7086/Bakbak" target="_blank" rel="noopener noreferrer" class="project-repo">
+                    <i class="ri-github-line" aria-hidden="true"></i> Source
+                  </a>
+                  <a href="https://bakbak-smoky.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-link">
+                    Live Demo <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
                   </a>
                 </div>
               </div>
             </article>
 
-            <!-- Project 6: BASE Studio Concept -->
-            <article class="project-card reveal" data-category="frontend"
-              data-title="BASE Studio Concept"
-              data-meta="Editorial Layout · Repo: Hogi"
-              data-summary="A high-contrast split-screen branding studio concept pairing stark monospace and display typography on the left with bold visual collage art on the right."
-              data-stack="HTML5, CSS3, Split Grid Layout"
-              data-url="https://github.com/jagbir7086/Hogi"
-              data-img="./images/work_studio.png"
-              data-crop="default">
-              <button type="button" class="browser-mock" data-open-modal aria-label="Preview BASE Studio Concept project details">
+            <!-- Project 6: Anapurna Caterer -->
+            <article class="project-card reveal" data-category="frontend">
+              <a href="https://anapurnacaterer-six.vercel.app/" target="_blank" rel="noopener noreferrer" class="browser-mock" aria-label="Open Anapurna Caterer live site">
                 <div class="browser-chrome">
                   <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-                  <span class="browser-url">github.com/jagbir7086/Hogi</span>
-                  <span class="preview-hint"><i class="ri-zoom-in-line" aria-hidden="true"></i> Inspect</span>
+                  <span class="browser-url">anapurnacaterer-six.vercel.app</span>
+                  <span class="preview-hint"><i class="ri-external-link-line" aria-hidden="true"></i> Open</span>
                 </div>
-                <div class="shot-frame">
-                  <img src="./images/work_studio.png" alt="BASE branding studio split-screen layout preview" loading="lazy">
+                <div class="vercel-banner vercel-banner--cater">
+                  <div class="vercel-banner-top">
+                    <span class="vercel-icon" aria-hidden="true"><i class="ri-restaurant-2-line"></i></span>
+                    <span class="vercel-live-badge">Live on Vercel</span>
+                  </div>
+                  <div>
+                    <p class="vercel-banner-title">Anapurna Caterer</p>
+                    <p class="vercel-banner-sub">Premium Catering Services</p>
+                  </div>
+                  <i class="ri-restaurant-2-line vercel-banner-bg-icon" aria-hidden="true"></i>
                 </div>
-              </button>
+              </a>
               <div class="project-body">
                 <div class="project-head">
-                  <h4>BASE Studio Concept</h4>
+                  <h4>Anapurna Caterer</h4>
                   <span class="project-kind">Frontend / UI</span>
                 </div>
-                <p>Split-screen creative studio concept focused on typographic contrast and poster composition.</p>
+                <p>Premium catering services website showcasing menus, event offerings, and client-ready presentation.</p>
                 <div class="project-footer">
-                  <span class="project-repo">HTML · CSS · Repo: Hogi</span>
-                  <a href="https://github.com/jagbir7086/Hogi" target="_blank" rel="noopener noreferrer" class="text-link">
-                    Source <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                  <a href="https://github.com/jagbir7086/anapurnacaterer" target="_blank" rel="noopener noreferrer" class="project-repo">
+                    <i class="ri-github-line" aria-hidden="true"></i> Source
+                  </a>
+                  <a href="https://anapurnacaterer-six.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-link">
+                    Live Demo <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 7: AirPods -->
+            <article class="project-card reveal" data-category="frontend">
+              <a href="https://airpods-nu-pink.vercel.app/" target="_blank" rel="noopener noreferrer" class="browser-mock" aria-label="Open AirPods live site">
+                <div class="browser-chrome">
+                  <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="browser-url">airpods-nu-pink.vercel.app</span>
+                  <span class="preview-hint"><i class="ri-external-link-line" aria-hidden="true"></i> Open</span>
+                </div>
+                <div class="vercel-banner vercel-banner--pods">
+                  <div class="vercel-banner-top">
+                    <span class="vercel-icon" aria-hidden="true"><i class="ri-headphone-line"></i></span>
+                    <span class="vercel-live-badge">Live on Vercel</span>
+                  </div>
+                  <div>
+                    <p class="vercel-banner-title">AirPods</p>
+                    <p class="vercel-banner-sub">Product Showcase Page</p>
+                  </div>
+                  <i class="ri-headphone-line vercel-banner-bg-icon" aria-hidden="true"></i>
+                </div>
+              </a>
+              <div class="project-body">
+                <div class="project-head">
+                  <h4>AirPods</h4>
+                  <span class="project-kind">Frontend / UI</span>
+                </div>
+                <p>Clean product showcase landing page highlighting AirPods design, visuals, and responsive presentation.</p>
+                <div class="project-footer">
+                  <a href="https://github.com/jagbir7086/Airpods" target="_blank" rel="noopener noreferrer" class="project-repo">
+                    <i class="ri-github-line" aria-hidden="true"></i> Source
+                  </a>
+                  <a href="https://airpods-nu-pink.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-link">
+                    Live Demo <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
                   </a>
                 </div>
               </div>
